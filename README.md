@@ -15,3 +15,4 @@
 |---|---|---|
 | log-memo-v2 | `log-memo-v2/` | `log-memo-v2_2026-12-30_0726.tar.gz`（版印 log-memo-v2-multisel-20261229） |
 | simple-memo | `simple-memo/` | `simple-memo20261230-1647.zip`（シンプルメモ 初版＋仕様書・機能一覧） |
+| seating-chart | `seating-chart/` | `seating-chart20261230-1912.zip`（座席表メーカー 初版＋仕様書・機能一覧） |
